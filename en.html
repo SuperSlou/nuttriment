@@ -22,7 +22,7 @@
 
 <div class="resume">
 <h2>Summary</h2>
-<p>This summary covers the main points. The full policy starts at section 1, and the full policy is what applies.</p>
+<p>This summary covers the main points. The full policy starts at section 1, and it's the version that applies.</p>
 <ul>
   <li><strong>No account, no server.</strong> Your diary, your profile, and your food list stay on your phone.</li>
   <li><strong>Nothing leaves your phone unless you act.</strong> A few features send data: the AI, the barcode scanner, Health Connect, backups, and reporting an AI answer. Section 3 says exactly what goes where.</li>
@@ -34,7 +34,7 @@
 
 <h2>1. Who is responsible</h2>
 <p>Nuttriment is developed and published by Healthy Slimmy. If you have a question about this policy or your data, email <a href="mailto:healthy.slimmy@gmail.com">healthy.slimmy@gmail.com</a>.</p>
-<p>The publisher only receives one kind of data: the reports you choose to send (section 3.5). Everything else stays on your phone, or goes to the services you choose to use.</p>
+<p>The publisher only gets what you decide to send: a report about an AI answer (section 3.5), or your export (section 3.4). Everything else stays on your phone, or goes to the services you choose to use.</p>
 
 <h2>2. What stays on your phone</h2>
 <p>The app keeps this on your phone, and nowhere else:</p>
@@ -44,6 +44,15 @@
   <li><strong>Your food list</strong> and your recipes.</li>
   <li><strong>Your settings,</strong> including your API key if you use the AI.</li>
   <li><strong>Your latest AI review</strong> and the questions you asked about it.</li>
+  <li><strong>An AI usage log</strong> for the last 90 days. For each request, it records:
+    <ul>
+      <li>the type of request (photo, text, review…);</li>
+      <li>the provider and model, and whether it was a backup model;</li>
+      <li>how much reasoning was requested;</li>
+      <li>how long it took, and the result (answer, limit reached, error…);</li>
+      <li>how many tokens it used. Tokens are the units AI providers bill by.</li>
+    </ul>
+    For each analysis you add or remove, it records how many lines the AI suggested, and how many you removed or changed. It has no text, no photos, no food names, and no AI answers.</li>
 </ul>
 <p>The app has no account and no server. The publisher has no way to read this data.</p>
 
@@ -81,7 +90,7 @@
 <h3>3.4 Backups</h3>
 <ul>
   <li><strong>Android backup:</strong> if backup is on for your phone, Android backs up the app's data to your Google account. If your phone has a screen lock, this backup is end-to-end encrypted, so Google can't read it. It includes your API key.</li>
-  <li><strong>Export:</strong> you can export your diary to a file and send it wherever you want. This file doesn't include your API key. What happens to it next is up to you.</li>
+  <li><strong>Export:</strong> you can export your data to a file and send it wherever you want. The file has your profile (including your weight), your diary, your food list, some settings, and the AI usage log described in section 2. It doesn't have your API key. So if you send your export to the publisher, the publisher gets all of this, and uses the usage log to compare AI models and what they cost. What you do with the file is up to you.</li>
   <li><strong>Automatic backup folder:</strong> if you pick a folder, the app saves a backup there each time you close your day. If that folder syncs to the cloud (Google Drive, for example), the file goes to that service.</li>
 </ul>
 
@@ -125,7 +134,7 @@
 <p>Depending on where you live, you may also have the right to access, correct, or delete your data, and to object to how it's used. To use these rights with the publisher, email <a href="mailto:healthy.slimmy@gmail.com">healthy.slimmy@gmail.com</a>. For data sent to Google, Anthropic, or Open Food Facts, contact them directly.</p>
 
 <h2>8. Age</h2>
-<p>Nuttriment is only for people 18 or older. The app asks the first time you open it, and doesn't go further for anyone younger.</p>
+<p>Nuttriment is only for people 18 or older. The app asks for your date of birth the first time you open it, and stops there if you're under 18.</p>
 
 <h2>9. Health</h2>
 <p>Nuttriment isn't a medical device. Its advice doesn't replace advice from a doctor or dietitian.</p>

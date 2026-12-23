@@ -22,7 +22,7 @@
 
 <div class="resume">
 <h2>En bref</h2>
-<p>Ce résumé reprend l'essentiel. Le texte complet commence à la section 1, et c'est lui qui fait foi.</p>
+<p>Ce résumé reprend l'essentiel. Le texte complet commence à la section 1, et c'est lui qui s'applique.</p>
 <ul>
   <li><strong>Pas de compte, pas de serveur.</strong> Ton journal, ton profil et ta liste d'aliments restent sur ton téléphone.</li>
   <li><strong>Rien ne part sans un geste de ta part.</strong> Quelques fonctions envoient des données : l'IA, le scanner de code-barres, Santé Connect, les sauvegardes et le signalement d'un texte de l'IA. La section 3 dit exactement quoi, et à qui.</li>
@@ -34,7 +34,7 @@
 
 <h2>1. Qui est responsable</h2>
 <p>Nuttriment est développée par Healthy Slimmy, qui en est l'éditeur. Pour toute question sur cette politique ou sur tes données, écris à <a href="mailto:healthy.slimmy@gmail.com">healthy.slimmy@gmail.com</a>.</p>
-<p>L'éditeur ne reçoit qu'une seule sorte de données : les signalements que tu choisis d'envoyer (section 3.5). Tout le reste vit sur ton téléphone, ou part chez les services que tu choisis d'utiliser.</p>
+<p>L'éditeur reçoit seulement ce que tu décides de lui envoyer : le signalement d'un texte de l'IA (section 3.5), ou ton export (section 3.4). Tout le reste est gardé sur ton téléphone, ou part chez les services que tu choisis d'utiliser.</p>
 
 <h2>2. Ce qui reste sur ton téléphone</h2>
 <p>L'app garde sur ton téléphone, et nulle part ailleurs :</p>
@@ -44,6 +44,15 @@
   <li><strong>Ta liste d'aliments</strong> et tes plats.</li>
   <li><strong>Tes réglages,</strong> dont ta clé API si tu utilises l'IA.</li>
   <li><strong>Ton dernier bilan IA</strong> et les questions que tu lui as posées.</li>
+  <li><strong>Un journal d'utilisation de l'IA,</strong> sur les 90 derniers jours. Pour chaque demande, il note :
+    <ul>
+      <li>le type de demande (photo, phrase, bilan…) ;</li>
+      <li>le fournisseur et le modèle, et s'il s'agit d'un modèle de secours ;</li>
+      <li>le niveau de réflexion demandé ;</li>
+      <li>le temps de réponse et le résultat (réponse, quota atteint, erreur…) ;</li>
+      <li>le nombre de jetons utilisés. Les jetons sont l'unité que les fournisseurs facturent.</li>
+    </ul>
+    Pour chaque analyse que tu valides ou retires, il note combien de lignes l'IA a proposées, et combien tu en as retirées ou corrigées. Il ne contient aucun texte, aucune photo, aucun nom d'aliment ni aucune réponse de l'IA.</li>
 </ul>
 <p>L'app n'a ni compte ni serveur. L'éditeur n'a aucun moyen de lire ces données.</p>
 
@@ -60,7 +69,7 @@
   <li><strong>Une photo de repas,</strong> si tu en prends une ou en choisis une dans ta galerie, avec la précision que tu as pu écrire. L'app te demande ton accord avant la première photo envoyée à chaque fournisseur.</li>
 </ul>
 <p>L'IA ne reçoit jamais ta date de naissance, ton âge, ta taille, ton sexe ni ton poids.</p>
-<p>Ce que le fournisseur fait de ces données relève de son contrat avec toi, puisque la clé API est la tienne :</p>
+<p>Comme la clé API est la tienne, c'est ton contrat avec le fournisseur qui décide de ce qu'il fait de ces données :</p>
 <ul>
   <li><strong>Google :</strong> sur l'offre gratuite de l'API Gemini, des personnes chez Google peuvent relire ce qui est envoyé, et Google peut s'en servir pour améliorer ses modèles. Voir les <a href="https://ai.google.dev/gemini-api/terms">conditions de l'API Gemini</a> et la <a href="https://policies.google.com/privacy?hl=fr">politique de confidentialité de Google</a>.</li>
   <li><strong>Anthropic :</strong> par défaut, Anthropic n'entraîne pas ses modèles sur ce qui passe par son API, et l'efface sous 30 jours, avec quelques exceptions. Voir la <a href="https://www.anthropic.com/legal/privacy">politique de confidentialité d'Anthropic</a>.</li>
@@ -81,7 +90,7 @@
 <h3>3.4 Les sauvegardes</h3>
 <ul>
   <li><strong>Sauvegarde Android :</strong> si elle est active sur ton téléphone, Android sauvegarde les données de l'app dans ton compte Google. Avec un code de verrouillage d'écran, cette sauvegarde est chiffrée de bout en bout : Google ne peut pas la lire. Elle comprend ta clé API.</li>
-  <li><strong>Export :</strong> tu peux exporter ton journal dans un fichier, et l'envoyer où tu veux. Ce fichier ne contient pas ta clé API. Ce que tu en fais ensuite dépend de toi.</li>
+  <li><strong>Export :</strong> tu peux exporter tes données dans un fichier, et l'envoyer où tu veux. Ce fichier contient ton profil (poids compris), ton journal, ta liste d'aliments, quelques réglages et le journal d'utilisation de l'IA décrit à la section 2. Il ne contient pas ta clé API. Si tu envoies ton export à l'éditeur, l'éditeur reçoit donc tout cela, et se sert du journal d'utilisation pour comparer les modèles et leur coût. Ce que tu fais du fichier dépend de toi.</li>
   <li><strong>Dossier de sauvegarde automatique :</strong> si tu choisis un dossier, l'app y écrit ta sauvegarde à chaque journée close. Si ce dossier est synchronisé (Google Drive, par exemple), le fichier part chez ce service.</li>
 </ul>
 
@@ -125,7 +134,7 @@
 <p>Si tu vis dans l'Union européenne, le RGPD te donne aussi le droit d'accéder à tes données, de les faire corriger ou effacer, et de t'opposer à leur traitement. Pour les exercer auprès de l'éditeur, écris à <a href="mailto:healthy.slimmy@gmail.com">healthy.slimmy@gmail.com</a>. Pour les données envoyées à Google, Anthropic ou Open Food Facts, adresse-toi à eux. Tu peux aussi saisir la <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>.</p>
 
 <h2>8. Âge</h2>
-<p>Nuttriment est réservée aux personnes de 18 ans ou plus. L'app le demande au premier lancement et refuse d'aller plus loin en dessous.</p>
+<p>Nuttriment est réservée aux personnes de 18 ans ou plus. L'app demande ta date de naissance au premier lancement, et s'arrête là si tu as moins de 18 ans.</p>
 
 <h2>9. Santé</h2>
 <p>Nuttriment n'est pas un dispositif médical, et ses conseils ne remplacent pas l'avis d'un médecin ou d'un diététicien.</p>
